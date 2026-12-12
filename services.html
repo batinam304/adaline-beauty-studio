@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services and Booking | Adaline Beauty Studio</title>
+<meta name="description" content="Discover Adaline beauty services and book an appointment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Marcellus&family=Marcellus+SC&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+</head>
+<body>
+<!-- Original supplied Figma photographs are used without editing. Add verified creator/source credits before submission. -->
+<!-- Website code prepared with AI assistance and adapted to the student's supplied Figma designs. -->
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+ <a class="logo" href="index.html" aria-label="Adaline home">ADALINE</a>
+ <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+ <nav id="primary-nav" aria-label="Main navigation">
+  <ul>
+   <li><a href="about.html" >About us</a></li>
+   <li><a href="services.html" aria-current="page">Services</a></li>
+   <li><a href="index.html#products" >Products</a></li>
+   <li><a href="contact.html" >Contact</a></li>
+  </ul>
+  <a class="btn" href="index.html?screen=login">Log in</a>
+  <a class="btn btn-dark" href="index.html?screen=signup">Sign in</a>
+ </nav>
+</header><main id="main">
+<section class="section wrap split discover-screen" id="discover-services">
+ <div><h1>Discover our<br>services</h1>
+  <p class="lead">Explore our range of beauty treatments designed to enhance your natural beauty.</p>
+  <a class="btn" href="#our-services">Explore services →</a>
+ </div>
+ <img class="round tall" src="media/makeup-brushes.jpg" alt="Makeup brushes in a cream pot beside a marble plinth">
+</section>
+<section class="section wrap services-screen" id="our-services">
+ <h2>Our Services</h2>
+ <p class="lead">A full range of beauty treatments for your hair, skin, and confidence.</p>
+ <div class="cards">
+  <article class="card"><img src="media/hair-care.jpeg" alt="Long glossy dark brown wavy hair"><h2>Hair care</h2></article>
+  <article class="card"><img src="media/face-care.jpeg" alt="A facial treatment with a cream mask applied by brush"><h2>Face care</h2></article>
+  <article class="card"><img src="media/nail-care.jpeg" alt="Hands with soft nude manicured nails resting on cream linen"><h2>Nail care</h2></article>
+ </div>
+</section>
+<section class="booking" id="booking">
+ <div class="wrap">
+  <h2>Book your appointment</h2>
+  <div class="booking-layout">
+   <div>
+    <div class="steps" role="group" aria-label="Booking progress">
+     <div class="step active" data-step-label="1"><span>1</span><br>Select Service</div>
+     <div class="step" data-step-label="2"><span>2</span><br>Choose Date</div>
+     <div class="step" data-step-label="3"><span>3</span><br>Select Time</div>
+     <div class="step" data-step-label="4"><span>4</span><br>Your Details</div>
+    </div>
+    <form id="booking-form" novalidate>
+     <section class="wizard-panel" data-step="1">
+      <h2>Select your service</h2><p>Choose your preferred treatment for your beauty appointment.</p>
+      <div class="field"><label for="service">Choose a service</label>
+       <select id="service" name="service" required>
+        <option value="">Choose a service</option><option>Hair Care</option><option>Face Care</option><option>Nail Care</option>
+       </select>
+      </div>
+     </section>
+     <section class="wizard-panel" data-step="2" hidden>
+      <h2>Choose your date</h2><p>Select a date for your beauty appointment.</p>
+      <div class="calendar" role="group" aria-label="Choose appointment date">
+       <div class="calendar-head">
+        <button type="button" class="calendar-nav" id="calendar-prev" aria-label="Previous month">‹</button>
+        <strong id="calendar-month">April 2026</strong>
+        <button type="button" class="calendar-nav" id="calendar-next" aria-label="Next month">›</button>
+       </div>
+       <div class="calendar-weekdays" aria-hidden="true"><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span></div>
+       <div class="calendar-days" id="calendar-days"></div>
+      </div>
+      <input type="hidden" id="booking-date" name="date">
+      <p class="calendar-selection" id="calendar-selection" aria-live="polite">Select a date.</p>
+     </section>
+     <section class="wizard-panel" data-step="3" hidden>
+      <h2>Select your time</h2><p>Choose the time that works best for you.</p>
+      <p id="chosen-date" class="muted">Choose a date in the previous step.</p>
+      <div class="time-grid" role="group" aria-label="Available appointment times">
+       <button class="time-option" type="button" aria-pressed="false" data-time="09:00">09:00</button>
+       <button class="time-option" type="button" aria-pressed="false" data-time="10:00">10:00</button>
+       <button class="time-option" type="button" aria-pressed="false" data-time="11:00">11:00</button>
+       <button class="time-option" type="button" aria-pressed="false" data-time="12:00">12:00</button>
+       <button class="time-option" type="button" aria-pressed="false" data-time="13:00">13:00</button>
+       <button class="time-option" type="button" aria-pressed="false" data-time="14:00">14:00</button>
+       <button class="time-option" type="button" aria-pressed="false" data-time="15:00">15:00</button>
+       <button class="time-option" type="button" aria-pressed="false" data-time="16:00">16:00</button>
+       <button class="time-option" type="button" aria-pressed="false" data-time="17:00">17:00</button>
+       <button class="time-option" type="button" aria-pressed="false" data-time="18:00">18:00</button>
+       <button class="time-option" type="button" aria-pressed="false" data-time="19:00">19:00</button>
+       <button class="time-option" type="button" aria-pressed="false" data-time="20:00">20:00</button>
+      </div><input type="hidden" id="booking-time" name="time">
+     </section>
+     <section class="wizard-panel" data-step="4" hidden>
+      <h2>Your details</h2><p>Please enter your details to confirm your appointment.</p>
+      <div class="details-fields">
+       <div class="field"><label for="customer-name">Full name</label><input id="customer-name" name="customerName" autocomplete="name" required minlength="2"></div>
+       <div class="field"><label for="customer-email">Email address</label><input id="customer-email" name="customerEmail" type="email" autocomplete="email" required></div>
+       <div class="field"><label for="customer-phone">Phone number</label><input id="customer-phone" name="phone" type="tel" autocomplete="tel" required></div>
+       <div class="field"><label for="special-requests">Special requests (optional)</label><textarea id="special-requests" name="requests" rows="3"></textarea></div>
+      </div>
+      <div class="booking-summary"><h3>Your appointment:</h3>
+       <p>Service: <strong id="summary-service">Not selected</strong></p>
+       <p>Date: <strong id="summary-date">Not selected</strong></p>
+       <p>Time: <strong id="summary-time">Not selected</strong></p>
+      </div>
+     </section>
+     <div class="wizard-actions">
+      <button class="btn" type="button" id="booking-back" hidden>← Back</button>
+      <button class="btn btn-dark" type="button" id="booking-next">Next →</button>
+      <button class="btn btn-dark" type="submit" id="booking-confirm" hidden>Confirm booking</button>
+     </div>
+     <p class="notice" id="booking-status" role="status" aria-live="polite"></p>
+    </form>
+   </div>
+   <img class="booking-photo" id="booking-photo" src="media/candle-and-flowers.jpg" alt="Candle and blossom branches in a calm beauty studio">
+  </div>
+ </div>
+</section>
+</main><footer class="site-footer"><div class="foot-grid">
+ <div><p class="logo">ADALINE</p><p>Beauty Studio. Timeless beauty, calm and considered care.</p></div>
+ <nav aria-label="Footer navigation"><ul>
+  <li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li>
+  <li><a href="services.html">Services</a></li><li><a href="index.html#products">Products</a></li>
+  <li><a href="contact.html">Contact</a></li>
+ </ul></nav>
+ <address><a href="tel:+447016957146">+44 7016 957146</a><br>
+ <a href="mailto:adalinebeauty@gmail.com">adalinebeauty@gmail.com</a><br>
+ 54 Edgware Rd, W2 2EH, London, United Kingdom</address>
+ </div><p class="copy">&copy; 2026 Adaline Beauty Studio.</p></footer></body></html>

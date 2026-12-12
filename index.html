@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adaline Beauty Studio | Timeless Beauty</title>
+<meta name="description" content="Adaline Beauty Studio. Timeless beauty.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Marcellus&family=Marcellus+SC&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+</head>
+<body>
+<!-- Original supplied Figma photographs are used without editing. Add verified creator/source credits before submission. -->
+<!-- Website code prepared with AI assistance and adapted to the student's supplied Figma designs. -->
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+ <a class="logo" href="index.html" aria-label="Adaline home">ADALINE</a>
+ <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+ <nav id="primary-nav" aria-label="Main navigation">
+  <ul>
+   <li><a href="about.html" >About us</a></li>
+   <li><a href="services.html" >Services</a></li>
+   <li><a href="index.html#products">Products</a></li>
+   <li><a href="contact.html" >Contact</a></li>
+  </ul>
+  <a class="btn" href="index.html?screen=login">Log in</a>
+  <a class="btn btn-dark" href="index.html?screen=signup">Sign in</a>
+ </nav>
+</header><main id="main">
+<div class="home-content" id="home-content">
+ <section class="hero"><div><h1>ADALINE<br>BEAUTY STUDIO</h1><p class="tagline">Timeless Beauty</p></div></section>
+ <section class="welcome"><div class="wrap welcome-grid">
+  <div><h2>Welcome to our<br>Beauty Salon</h2></div>
+  <div><p>Indulge in our luxurious hair, nails, and makeup treatments.</p>
+   <div class="btns"><a class="btn" href="services.html#discover-services">Discover</a><a class="btn btn-dark" href="services.html#booking">Book now</a></div>
+  </div>
+ </div></section>
+ <section class="section wrap products-screen" id="products">
+  <div class="product-feature"><div><h2>Professional<br>Beauty Products</h2>
+   <p class="lead">A selection of high-quality products we trust and use in our studio.</p>
+   <a class="btn" href="contact.html">Explore products →</a>
+  </div><img class="round tall" src="media/products.png" alt="Adaline beauty cream and body lotion displayed on a marble plinth"></div>
+ </section>
+</div>
+<section class="auth-screen" id="signup-screen" data-auth-screen="signup" hidden>
+ <div class="auth-layout"><img class="auth-photo" src="media/treatment-room.png" alt="Warmly lit beauty treatment room">
+  <div class="auth-content"><h2>Create your account</h2><p>Join Adaline and enjoy a personalized beauty experience.</p>
+   <form class="demo-form auth-form" data-message="Your details have been checked. Account creation requires a secure server connection.">
+    <div class="field"><label class="visually-hidden" for="signup-name">Full name</label><input id="signup-name" name="name" placeholder="Full name" autocomplete="name" required minlength="2"></div>
+    <div class="field"><label class="visually-hidden" for="signup-email">Email address</label><input id="signup-email" name="email" type="email" placeholder="Email address" autocomplete="email" required></div>
+    <div class="field"><label class="visually-hidden" for="signup-password">Password</label><input id="signup-password" name="password" type="password" placeholder="Password" autocomplete="new-password" minlength="8" required></div>
+    <div class="field"><label class="visually-hidden" for="signup-confirm">Confirm password</label><input id="signup-confirm" name="confirm" type="password" placeholder="Confirm password" autocomplete="new-password" minlength="8" required></div>
+    <button class="btn btn-dark auth-submit" type="submit">Create account</button><p class="notice" aria-live="polite"></p>
+   </form><p class="auth-switch">Already have an account? <a href="index.html?screen=login">Log in</a></p>
+  </div>
+ </div>
+</section>
+<section class="auth-screen" id="login-screen" data-auth-screen="login" hidden>
+ <div class="auth-layout"><img class="auth-photo" src="media/spa-tools.png" alt="Amber beauty products, towels and a candle in a calm studio">
+  <div class="auth-content"><h2>Welcome back</h2><p>Log in into your Adaline account.</p>
+   <form class="demo-form auth-form" data-message="Your details have been checked. Sign-in requires a secure server connection.">
+    <div class="field"><label class="visually-hidden" for="login-email">Email address</label><input id="login-email" name="email" type="email" placeholder="Email address" autocomplete="email" required></div>
+    <div class="field"><label class="visually-hidden" for="login-password">Password</label><input id="login-password" name="password" type="password" placeholder="Password" autocomplete="current-password" required></div>
+    <div class="auth-options"><label class="checkbox-inline"><input type="checkbox" name="remember"> Remember me</label><a href="mailto:adalinebeauty@gmail.com?subject=Password%20reset">Forgot password?</a></div>
+    <button class="btn btn-dark auth-submit" type="submit">Log in</button><p class="notice" aria-live="polite"></p>
+   </form><p class="auth-switch">Don't have an account? <a href="index.html?screen=signup">Sign in</a></p>
+  </div>
+ </div>
+</section>
+</main><footer class="site-footer"><div class="foot-grid">
+ <div><p class="logo">ADALINE</p><p>Beauty Studio. Timeless beauty, calm and considered care.</p></div>
+ <nav aria-label="Footer navigation"><ul>
+  <li><a href="index.html">Home</a></li><li><a href="about.html">About us</a></li>
+  <li><a href="services.html">Services</a></li><li><a href="index.html#products">Products</a></li>
+  <li><a href="contact.html">Contact</a></li>
+ </ul></nav>
+ <address><a href="tel:+447016957146">+44 7016 957146</a><br>
+ <a href="mailto:adalinebeauty@gmail.com">adalinebeauty@gmail.com</a><br>
+ 54 Edgware Rd, W2 2EH, London, United Kingdom</address>
+ </div><p class="copy">&copy; 2026 Adaline Beauty Studio.</p></footer></body></html>
